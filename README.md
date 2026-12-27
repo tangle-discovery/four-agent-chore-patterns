@@ -15,7 +15,7 @@ Both should find that no admissible profile defeats all 3,362 allocations.
 
 ## What is not shown
 
-These results depend on the specified copy counts and cost equalities. The universal nine-chore question for four unrelated cost vectors remains open here.
+These results depend on the specified copy counts and cost equalities. For four unrelated cost vectors, nine chores can fail too: [this table](https://github.com/tangle-discovery/efx-chore-extension-tests/blob/main/side_4x9.md) has no EFX allocation. All 262,144 ways were counted again on 27 December 2026.
 
 ## Files
 
