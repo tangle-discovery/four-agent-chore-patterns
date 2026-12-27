@@ -1,0 +1,40 @@
+COUNT GENERATION shape=S2 total_tables=35000 certificate_allocations=3362 seconds=0.857
+ENCODED shape=S2 distinct_allocations=3362 file=full-S2.clauses.independent.smt2
+INDEPENDENT shape=S2 cube=all distinct_allocations=3362 smt2=full-S2.clauses.independent.smt2
+Z3 result=unsat seconds=1.905
+CVC5 result=unsat seconds=5.245
+COVER VERIFIED
+COPY RECHECK shape=S2 allocations=3362 result=unsat seconds=5.604
+INDEPENDENT COVER RECHECK PASS
+COUNT GENERATION shape=S3 total_tables=35840 certificate_allocations=4869 seconds=1.149
+ENCODED shape=S3 distinct_allocations=4869 file=full-S3.clauses.independent.smt2
+INDEPENDENT shape=S3 cube=all distinct_allocations=4869 smt2=full-S3.clauses.independent.smt2
+Z3 result=unsat seconds=378.071
+CVC5 result=unsat seconds=404.211
+COVER VERIFIED
+COPY RECHECK shape=S3 allocations=4869 result=unsat seconds=418.111
+INDEPENDENT COVER RECHECK PASS
+COUNT GENERATION shape=S4 total_tables=5376 certificate_allocations=880 seconds=0.103
+ENCODED shape=S4 distinct_allocations=880 file=full-S4.clauses.independent.smt2
+INDEPENDENT shape=S4 cube=all distinct_allocations=880 smt2=full-S4.clauses.independent.smt2
+Z3 result=unsat seconds=0.666
+CVC5 result=unsat seconds=1.275
+COVER VERIFIED
+COPY RECHECK shape=S4 allocations=880 result=unsat seconds=1.969
+INDEPENDENT COVER RECHECK PASS
+COUNT GENERATION shape=S5 total_tables=21504 certificate_allocations=1454 seconds=0.330
+ENCODED shape=S5 distinct_allocations=1454 file=full-S5.clauses.independent.smt2
+INDEPENDENT shape=S5 cube=all distinct_allocations=1454 smt2=full-S5.clauses.independent.smt2
+Z3 result=unsat seconds=56.199
+CVC5 result=unsat seconds=75.058
+COVER VERIFIED
+COPY RECHECK shape=S5 allocations=1454 result=unsat seconds=65.723
+INDEPENDENT COVER RECHECK PASS
+COUNT GENERATION shape=S6 total_tables=8960 certificate_allocations=1596 seconds=0.187
+ENCODED shape=S6 distinct_allocations=1596 file=full-S6.clauses.independent.smt2
+INDEPENDENT shape=S6 cube=all distinct_allocations=1596 smt2=full-S6.clauses.independent.smt2
+Z3 result=unsat seconds=4.245
+CVC5 result=unsat seconds=9.488
+COVER VERIFIED
+COPY RECHECK shape=S6 allocations=1596 result=unsat seconds=8.809
+INDEPENDENT COVER RECHECK PASS

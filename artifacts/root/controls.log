@@ -1,0 +1,8 @@
+Z3 result=unsat seconds=0.001
+CVC5 result=unsat seconds=0.004
+COPY RECHECK shape=C0 allocations=1 result=unsat seconds=0.004
+INDEPENDENT COVER RECHECK PASS
+Z3 result=sat seconds=0.001
+CVC5 result=sat seconds=0.003
+COPY RECHECK shape=C0 allocations=0 result=sat seconds=0.005
+CHECKER CONTROLS PASS: valid cover UNSAT; empty cover SAT; malformed partition rejected

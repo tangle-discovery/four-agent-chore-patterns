@@ -1,0 +1,23 @@
+iter=1 check=0.0s efx_listed=400 new=400 lemma_new=0 clauses=400 atoms=4003 t=1s
+iter=2 check=0.0s efx_listed=400 new=219 lemma_new=0 clauses=619 atoms=5066 t=2s
+iter=3 check=0.1s efx_listed=400 new=222 lemma_new=0 clauses=841 atoms=6049 t=2s
+iter=4 check=0.0s efx_listed=400 new=175 lemma_new=0 clauses=1016 atoms=6977 t=3s
+iter=5 check=0.0s efx_listed=252 new=63 lemma_new=0 clauses=1079 atoms=7093 t=3s
+iter=6 check=0.0s efx_listed=180 new=45 lemma_new=0 clauses=1124 atoms=7143 t=3s
+iter=7 check=0.0s efx_listed=400 new=153 lemma_new=0 clauses=1277 atoms=7264 t=3s
+iter=8 check=0.0s efx_listed=216 new=54 lemma_new=0 clauses=1331 atoms=7298 t=3s
+iter=9 check=0.1s efx_listed=400 new=222 lemma_new=0 clauses=1553 atoms=7646 t=3s
+iter=10 check=0.0s efx_listed=400 new=114 lemma_new=0 clauses=1667 atoms=7826 t=4s
+iter=11 check=0.2s efx_listed=400 new=168 lemma_new=0 clauses=1835 atoms=8728 t=4s
+iter=12 check=0.4s efx_listed=400 new=336 lemma_new=0 clauses=2171 atoms=9413 t=5s
+iter=13 check=0.1s efx_listed=400 new=207 lemma_new=0 clauses=2378 atoms=10124 t=6s
+iter=14 check=0.2s efx_listed=400 new=105 lemma_new=0 clauses=2483 atoms=10360 t=6s
+iter=15 check=0.1s efx_listed=400 new=198 lemma_new=0 clauses=2681 atoms=10856 t=7s
+iter=16 check=0.3s efx_listed=252 new=63 lemma_new=0 clauses=2744 atoms=11075 t=7s
+iter=17 check=0.0s efx_listed=400 new=127 lemma_new=0 clauses=2871 atoms=11456 t=7s
+iter=18 check=0.2s efx_listed=400 new=171 lemma_new=0 clauses=3042 atoms=11879 t=8s
+iter=19 check=0.1s efx_listed=360 new=90 lemma_new=0 clauses=3132 atoms=12032 t=8s
+iter=20 check=0.1s efx_listed=0 new=0 lemma_new=0 clauses=3132 atoms=12032 t=8s
+INSTANCE types=2,2 | 6 6 6 78 223 223 223 247 247 247 ; 32 32 32 17 2 2 2 44 44 44
+VERDICT N=4 M=10 types=2,2 pins=none lemma=0 import_cuts=0 SAT iterations=20 clauses=3132 lemma_clauses=0 atoms=12032 seconds=8
+

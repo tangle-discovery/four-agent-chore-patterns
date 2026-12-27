@@ -1,0 +1,79 @@
+RUN python3 ./check-controls.py
+Z3 result=unsat seconds=0.001
+CVC5 result=unsat seconds=0.003
+COPY RECHECK shape=C0 allocations=1 result=unsat seconds=0.004
+INDEPENDENT COVER RECHECK PASS
+Z3 result=sat seconds=0.001
+CVC5 result=sat seconds=0.003
+COPY RECHECK shape=C0 allocations=0 result=sat seconds=0.003
+CHECKER CONTROLS PASS: valid cover UNSAT; empty cover SAT; malformed partition rejected
+RUN python3 ./s1.py
+S1 construction checks passed: 729 fixtures
+CERTIFICATE S2 sha256=4bd59515fe12f9527dbc63b3e60b06059db2bbcf464a3e6a103e6ba4949eb57e
+RUN python3 ./full-count-cover.py S2 generated-S2
+COUNT GENERATION shape=S2 total_tables=35000 certificate_allocations=3362 seconds=0.600
+ENCODED shape=S2 distinct_allocations=3362 file=generated-S2.clauses.independent.smt2
+RUN python3 ./check-cover.py S2 ./S2.clauses
+INDEPENDENT shape=S2 cube=all distinct_allocations=3362 smt2=./S2.clauses.independent.smt2
+Z3 result=unsat seconds=1.501
+CVC5 result=unsat seconds=4.296
+COVER VERIFIED
+RUN python3 ./recheck-cover-cvc5.py S2 ./S2.clauses
+COPY RECHECK shape=S2 allocations=3362 result=unsat seconds=4.637
+INDEPENDENT COVER RECHECK PASS
+CERTIFICATE S3 sha256=ddb57f8fbf47762723dc2e2354735be32a08e707a6ef41e2b7f9662fabdb402d
+RUN python3 ./full-count-cover.py S3 generated-S3
+COUNT GENERATION shape=S3 total_tables=35840 certificate_allocations=4869 seconds=0.722
+ENCODED shape=S3 distinct_allocations=4869 file=generated-S3.clauses.independent.smt2
+RUN python3 ./check-cover.py S3 ./S3.clauses
+INDEPENDENT shape=S3 cube=all distinct_allocations=4869 smt2=./S3.clauses.independent.smt2
+Z3 result=unsat seconds=330.931
+CVC5 result=unsat seconds=365.395
+COVER VERIFIED
+RUN python3 ./recheck-cover-cvc5.py S3 ./S3.clauses
+COPY RECHECK shape=S3 allocations=4869 result=unsat seconds=400.955
+INDEPENDENT COVER RECHECK PASS
+CERTIFICATE S4 sha256=30a7acc2c4aa9199e1f64fb0cd9d28b0ebd3844e5f2eeb0fb467d46abc2184f2
+RUN python3 ./full-count-cover.py S4 generated-S4
+COUNT GENERATION shape=S4 total_tables=5376 certificate_allocations=880 seconds=0.091
+ENCODED shape=S4 distinct_allocations=880 file=generated-S4.clauses.independent.smt2
+RUN python3 ./check-cover.py S4 ./S4.clauses
+INDEPENDENT shape=S4 cube=all distinct_allocations=880 smt2=./S4.clauses.independent.smt2
+Z3 result=unsat seconds=0.697
+CVC5 result=unsat seconds=1.368
+COVER VERIFIED
+RUN python3 ./recheck-cover-cvc5.py S4 ./S4.clauses
+COPY RECHECK shape=S4 allocations=880 result=unsat seconds=1.383
+INDEPENDENT COVER RECHECK PASS
+CERTIFICATE S5 sha256=23f7c6373a5b9e38279066d48d59f89780739375644721d6749beeb98e9cd283
+RUN python3 ./full-count-cover.py S5 generated-S5
+COUNT GENERATION shape=S5 total_tables=21504 certificate_allocations=1454 seconds=0.379
+ENCODED shape=S5 distinct_allocations=1454 file=generated-S5.clauses.independent.smt2
+RUN python3 ./check-cover.py S5 ./S5.clauses
+INDEPENDENT shape=S5 cube=all distinct_allocations=1454 smt2=./S5.clauses.independent.smt2
+Z3 result=unsat seconds=51.108
+CVC5 result=unsat seconds=68.677
+COVER VERIFIED
+RUN python3 ./recheck-cover-cvc5.py S5 ./S5.clauses
+COPY RECHECK shape=S5 allocations=1454 result=unsat seconds=55.117
+INDEPENDENT COVER RECHECK PASS
+CERTIFICATE S6 sha256=f70e16276fc0b9b738bbe2b8ae4541080ca0f3c1d5ada06b01bcb9ab8e251bf6
+RUN python3 ./full-count-cover.py S6 generated-S6
+COUNT GENERATION shape=S6 total_tables=8960 certificate_allocations=1596 seconds=0.192
+ENCODED shape=S6 distinct_allocations=1596 file=generated-S6.clauses.independent.smt2
+RUN python3 ./check-cover.py S6 ./S6.clauses
+INDEPENDENT shape=S6 cube=all distinct_allocations=1596 smt2=./S6.clauses.independent.smt2
+Z3 result=unsat seconds=3.978
+CVC5 result=unsat seconds=8.488
+COVER VERIFIED
+RUN python3 ./recheck-cover-cvc5.py S6 ./S6.clauses
+COPY RECHECK shape=S6 allocations=1596 result=unsat seconds=6.432
+INDEPENDENT COVER RECHECK PASS
+RUN python3 ./recheck-instances.py
+S7 C++ allocations=1048576 efx_allocations=0
+S7 Python S7.json: agents=4 chores=10 efx_allocations=0
+S8 C++ allocations=1048576 efx_allocations=0
+S8 Python S8.json: agents=4 chores=10 efx_allocations=0
+CONTROLS PASS: known-good input accepted; zero-cost input rejected
+S7 S8 INDEPENDENT EXHAUSTIVE RECHECK PASS
+ALL EIGHT SHAPES INDEPENDENTLY VERIFIED
